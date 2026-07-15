@@ -16,6 +16,37 @@ This is an [Expo](https://expo.dev) project created with [`create-expo-app`](htt
    npx expo start
    ```
 
+## Phase 0 project setup
+
+This app is set up for Expo development builds so Android testing is not blocked by Expo Go SDK compatibility.
+
+1. Copy the environment template:
+
+   ```bash
+   cp .env.example .env
+   ```
+
+2. Fill in the Supabase values in `.env` from your Supabase project settings:
+
+   ```bash
+   EXPO_PUBLIC_SUPABASE_URL=
+   EXPO_PUBLIC_SUPABASE_PUBLISHABLE_KEY=
+   ```
+
+3. Build and run the Android development client:
+
+   ```bash
+   npm run android:dev
+   ```
+
+4. After the dev client is installed on your device/emulator, start Metro for it:
+
+   ```bash
+   npm run start:dev
+   ```
+
+Auth setup details live in [`docs/supabase-auth-setup.md`](docs/supabase-auth-setup.md).
+
 In the output, you'll find options to open the app in a
 
 - [development build](https://docs.expo.dev/develop/development-builds/introduction/)
